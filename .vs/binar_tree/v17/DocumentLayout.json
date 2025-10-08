@@ -1,0 +1,66 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\code\\cpp\\binar_tree\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF76DE4B-8824-4B5B-8D10-5AFC44333539}|binar_tree\\binar_tree.vcxproj|F:\\code\\cpp\\binar_tree\\binar_tree\\Tree.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FF76DE4B-8824-4B5B-8D10-5AFC44333539}|binar_tree\\binar_tree.vcxproj|solutionrelative:binar_tree\\Tree.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF76DE4B-8824-4B5B-8D10-5AFC44333539}|binar_tree\\binar_tree.vcxproj|F:\\code\\cpp\\binar_tree\\binar_tree\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FF76DE4B-8824-4B5B-8D10-5AFC44333539}|binar_tree\\binar_tree.vcxproj|solutionrelative:binar_tree\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Tree.hpp",
+              "DocumentMoniker": "F:\\code\\cpp\\binar_tree\\binar_tree\\Tree.hpp",
+              "RelativeDocumentMoniker": "binar_tree\\Tree.hpp",
+              "ToolTip": "F:\\code\\cpp\\binar_tree\\binar_tree\\Tree.hpp",
+              "RelativeToolTip": "binar_tree\\Tree.hpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-08T08:18:50.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "main.cpp",
+              "DocumentMoniker": "F:\\code\\cpp\\binar_tree\\binar_tree\\main.cpp",
+              "RelativeDocumentMoniker": "binar_tree\\main.cpp",
+              "ToolTip": "F:\\code\\cpp\\binar_tree\\binar_tree\\main.cpp",
+              "RelativeToolTip": "binar_tree\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-08T08:14:36.464Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
